@@ -1,12 +1,320 @@
 [
   {
-    "ticket_id": "SMOKE-01",
-    "status": "AUTO_DRAFT_READY",
-    "summary": "Billing email update request handled via support policy lookup."
+    "timestamp": "2026-12-05T13:45:07.225742",
+    "ticket_id": "TCK-101",
+    "status": "ESCALATED_APPROVED",
+    "summary": "Category=Technical, Urgency=Medium, ApprovalRequired=True, Status=ESCALATED_APPROVED"
   },
   {
-    "ticket_id": "SMOKE-02",
+    "timestamp": "2026-12-05T13:45:19.742235",
+    "ticket_id": "TCK-102",
     "status": "ESCALATED_APPROVED",
-    "summary": "Refund request above INR 2,000 routed for human approval and approved."
+    "summary": "Category=Technical, Urgency=Medium, ApprovalRequired=True, Status=ESCALATED_APPROVED"
+  },
+  {
+    "timestamp": "2026-12-05T13:45:24.348416",
+    "ticket_id": "TCK-103",
+    "status": "ESCALATED_APPROVED",
+    "summary": "Category=Technical, Urgency=Medium, ApprovalRequired=True, Status=ESCALATED_APPROVED"
+  },
+  {
+    "timestamp": "2026-12-05T13:47:42.943848",
+    "ticket_id": "TCK-201",
+    "status": "ESCALATED_APPROVED",
+    "summary": "Category=Technical, Urgency=Medium, ApprovalRequired=True, Status=ESCALATED_APPROVED"
+  },
+  {
+    "timestamp": "2026-12-05T13:47:43.935961",
+    "ticket_id": "TCK-202",
+    "status": "ESCALATED_APPROVED",
+    "summary": "Category=Technical, Urgency=Medium, ApprovalRequired=True, Status=ESCALATED_APPROVED"
+  },
+  {
+    "timestamp": "2026-12-05T13:47:48.731857",
+    "ticket_id": "TCK-203",
+    "status": "ESCALATED_APPROVED",
+    "summary": "Category=Technical, Urgency=Medium, ApprovalRequired=True, Status=ESCALATED_APPROVED"
+  },
+  {
+    "timestamp": "2026-12-05T13:47:49.393085",
+    "ticket_id": "TCK-204",
+    "status": "ESCALATED_APPROVED",
+    "summary": "Category=Technical, Urgency=Medium, ApprovalRequired=True, Status=ESCALATED_APPROVED"
+  },
+  {
+    "timestamp": "2026-12-05T13:47:54.363034",
+    "ticket_id": "TCK-205",
+    "status": "ESCALATED_REJECTED",
+    "summary": "Category=Technical, Urgency=Medium, ApprovalRequired=True, Status=ESCALATED_REJECTED"
+  },
+  {
+    "timestamp": "2026-12-05T13:48:04.124599",
+    "ticket_id": "TCK-206",
+    "status": "ESCALATED_APPROVED",
+    "summary": "Category=Technical, Urgency=Medium, ApprovalRequired=True, Status=ESCALATED_APPROVED"
+  },
+  {
+    "timestamp": "2026-12-05T13:48:23.365720",
+    "ticket_id": "TCK-207",
+    "status": "ESCALATED_APPROVED",
+    "summary": "Category=Technical, Urgency=Medium, ApprovalRequired=True, Status=ESCALATED_APPROVED"
+  },
+  {
+    "timestamp": "2026-12-05T13:48:23.735230",
+    "ticket_id": "TCK-208",
+    "status": "ESCALATED_APPROVED",
+    "summary": "Category=Technical, Urgency=Medium, ApprovalRequired=True, Status=ESCALATED_APPROVED"
+  },
+  {
+    "timestamp": "2026-12-05T13:48:23.973129",
+    "ticket_id": "TCK-209",
+    "status": "ESCALATED_APPROVED",
+    "summary": "Category=Technical, Urgency=Medium, ApprovalRequired=True, Status=ESCALATED_APPROVED"
+  },
+  {
+    "timestamp": "2026-12-05T13:54:34.352112",
+    "ticket_id": "TCK-210",
+    "status": "ESCALATED_APPROVED",
+    "summary": "Category=Technical, Urgency=Medium, ApprovalRequired=True, Status=ESCALATED_APPROVED"
+  },
+  {
+    "timestamp": "2026-12-05T14:00:07.045062",
+    "ticket_id": "TCK-201",
+    "status": "ESCALATED_APPROVED",
+    "summary": "Category=Technical, Urgency=Medium, ApprovalRequired=True, Status=ESCALATED_APPROVED"
+  },
+  {
+    "timestamp": "2026-12-05T14:00:07.745084",
+    "ticket_id": "TCK-202",
+    "status": "ESCALATED_APPROVED",
+    "summary": "Category=Technical, Urgency=Medium, ApprovalRequired=True, Status=ESCALATED_APPROVED"
+  },
+  {
+    "timestamp": "2026-12-05T14:00:27.843776",
+    "ticket_id": "TCK-203",
+    "status": "ESCALATED_APPROVED",
+    "summary": "Category=Technical, Urgency=Medium, ApprovalRequired=True, Status=ESCALATED_APPROVED"
+  },
+  {
+    "timestamp": "2026-12-05T14:00:28.286832",
+    "ticket_id": "TCK-204",
+    "status": "ESCALATED_APPROVED",
+    "summary": "Category=Technical, Urgency=Medium, ApprovalRequired=True, Status=ESCALATED_APPROVED"
+  },
+  {
+    "timestamp": "2026-12-05T14:00:33.300143",
+    "ticket_id": "TCK-205",
+    "status": "ESCALATED_APPROVED",
+    "summary": "Category=Technical, Urgency=Medium, ApprovalRequired=True, Status=ESCALATED_APPROVED"
+  },
+  {
+    "timestamp": "2026-12-05T14:00:37.988154",
+    "ticket_id": "TCK-206",
+    "status": "ESCALATED_APPROVED",
+    "summary": "Category=Technical, Urgency=Medium, ApprovalRequired=True, Status=ESCALATED_APPROVED"
+  },
+  {
+    "timestamp": "2026-12-05T14:00:42.259717",
+    "ticket_id": "TCK-207",
+    "status": "ESCALATED_APPROVED",
+    "summary": "Category=Technical, Urgency=Medium, ApprovalRequired=True, Status=ESCALATED_APPROVED"
+  },
+  {
+    "timestamp": "2026-12-05T14:00:42.490771",
+    "ticket_id": "TCK-208",
+    "status": "ESCALATED_APPROVED",
+    "summary": "Category=Technical, Urgency=Medium, ApprovalRequired=True, Status=ESCALATED_APPROVED"
+  },
+  {
+    "timestamp": "2026-12-05T14:00:42.866692",
+    "ticket_id": "TCK-209",
+    "status": "ESCALATED_APPROVED",
+    "summary": "Category=Technical, Urgency=Medium, ApprovalRequired=True, Status=ESCALATED_APPROVED"
+  },
+  {
+    "timestamp": "2026-12-05T14:00:46.866269",
+    "ticket_id": "TCK-210",
+    "status": "ESCALATED_REJECTED",
+    "summary": "Category=Technical, Urgency=Medium, ApprovalRequired=True, Status=ESCALATED_REJECTED"
+  },
+  {
+    "timestamp": "2026-12-05T14:00:52.372309",
+    "ticket_id": "TCK-201",
+    "status": "ESCALATED_APPROVED",
+    "summary": "Category=Technical, Urgency=Medium, ApprovalRequired=True, Status=ESCALATED_APPROVED"
+  },
+  {
+    "timestamp": "2026-12-05T14:00:53.215665",
+    "ticket_id": "TCK-202",
+    "status": "ESCALATED_APPROVED",
+    "summary": "Category=Technical, Urgency=Medium, ApprovalRequired=True, Status=ESCALATED_APPROVED"
+  },
+  {
+    "timestamp": "2026-12-05T14:00:58.891974",
+    "ticket_id": "TCK-203",
+    "status": "ESCALATED_REJECTED",
+    "summary": "Category=Technical, Urgency=Medium, ApprovalRequired=True, Status=ESCALATED_REJECTED"
+  },
+  {
+    "timestamp": "2026-12-05T14:00:59.226343",
+    "ticket_id": "TCK-204",
+    "status": "ESCALATED_APPROVED",
+    "summary": "Category=Technical, Urgency=Medium, ApprovalRequired=True, Status=ESCALATED_APPROVED"
+  },
+  {
+    "timestamp": "2026-12-05T14:01:03.043563",
+    "ticket_id": "TCK-205",
+    "status": "ESCALATED_APPROVED",
+    "summary": "Category=Technical, Urgency=Medium, ApprovalRequired=True, Status=ESCALATED_APPROVED"
+  },
+  {
+    "timestamp": "2026-12-05T14:01:11.683936",
+    "ticket_id": "TCK-206",
+    "status": "ESCALATED_APPROVED",
+    "summary": "Category=Technical, Urgency=Medium, ApprovalRequired=True, Status=ESCALATED_APPROVED"
+  },
+  {
+    "timestamp": "2026-12-05T14:01:16.787473",
+    "ticket_id": "TCK-207",
+    "status": "ESCALATED_REJECTED",
+    "summary": "Category=Technical, Urgency=Medium, ApprovalRequired=True, Status=ESCALATED_REJECTED"
+  },
+  {
+    "timestamp": "2026-12-05T14:01:17.010790",
+    "ticket_id": "TCK-208",
+    "status": "ESCALATED_APPROVED",
+    "summary": "Category=Technical, Urgency=Medium, ApprovalRequired=True, Status=ESCALATED_APPROVED"
+  },
+  {
+    "timestamp": "2026-12-05T14:01:17.223649",
+    "ticket_id": "TCK-209",
+    "status": "ESCALATED_APPROVED",
+    "summary": "Category=Technical, Urgency=Medium, ApprovalRequired=True, Status=ESCALATED_APPROVED"
+  },
+  {
+    "timestamp": "2026-12-05T14:01:21.459876",
+    "ticket_id": "TCK-210",
+    "status": "ESCALATED_REJECTED",
+    "summary": "Category=Technical, Urgency=Medium, ApprovalRequired=True, Status=ESCALATED_REJECTED"
+  },
+  {
+    "timestamp": "2026-12-05T14:07:05.815446",
+    "ticket_id": "TCK-201",
+    "status": "ESCALATED_APPROVED",
+    "summary": "Category=Technical, Urgency=Medium, ApprovalRequired=True, Status=ESCALATED_APPROVED"
+  },
+  {
+    "timestamp": "2026-12-05T14:07:06.564975",
+    "ticket_id": "TCK-202",
+    "status": "ESCALATED_APPROVED",
+    "summary": "Category=Account, Urgency=High, ApprovalRequired=True, Status=ESCALATED_APPROVED"
+  },
+  {
+    "timestamp": "2026-12-05T14:07:11.653703",
+    "ticket_id": "TCK-203",
+    "status": "ESCALATED_APPROVED",
+    "summary": "Category=Technical, Urgency=Medium, ApprovalRequired=True, Status=ESCALATED_APPROVED"
+  },
+  {
+    "timestamp": "2026-12-05T14:07:11.894654",
+    "ticket_id": "TCK-204",
+    "status": "ESCALATED_APPROVED",
+    "summary": "Category=Account, Urgency=High, ApprovalRequired=True, Status=ESCALATED_APPROVED"
+  },
+  {
+    "timestamp": "2026-12-05T14:07:16.182862",
+    "ticket_id": "TCK-205",
+    "status": "ESCALATED_APPROVED",
+    "summary": "Category=Technical, Urgency=Medium, ApprovalRequired=True, Status=ESCALATED_APPROVED"
+  },
+  {
+    "timestamp": "2026-12-05T14:07:20.384688",
+    "ticket_id": "TCK-206",
+    "status": "ESCALATED_APPROVED",
+    "summary": "Category=Technical, Urgency=Medium, ApprovalRequired=True, Status=ESCALATED_APPROVED"
+  },
+  {
+    "timestamp": "2026-12-05T14:07:25.561404",
+    "ticket_id": "TCK-207",
+    "status": "ESCALATED_APPROVED",
+    "summary": "Category=Technical, Urgency=Medium, ApprovalRequired=True, Status=ESCALATED_APPROVED"
+  },
+  {
+    "timestamp": "2026-12-05T14:07:25.792948",
+    "ticket_id": "TCK-208",
+    "status": "ESCALATED_APPROVED",
+    "summary": "Category=Account, Urgency=High, ApprovalRequired=True, Status=ESCALATED_APPROVED"
+  },
+  {
+    "timestamp": "2026-12-05T14:07:26.203310",
+    "ticket_id": "TCK-209",
+    "status": "ESCALATED_APPROVED",
+    "summary": "Category=Account, Urgency=High, ApprovalRequired=True, Status=ESCALATED_APPROVED"
+  },
+  {
+    "timestamp": "2026-12-05T14:07:30.114089",
+    "ticket_id": "TCK-210",
+    "status": "ESCALATED_APPROVED",
+    "summary": "Category=Technical, Urgency=Medium, ApprovalRequired=True, Status=ESCALATED_APPROVED"
+  },
+  {
+    "timestamp": "2026-12-05T14:09:09.200425",
+    "ticket_id": "TCK-201",
+    "status": "ESCALATED_APPROVED",
+    "summary": "Category=Technical, Urgency=Medium, ApprovalRequired=True, Status=ESCALATED_APPROVED"
+  },
+  {
+    "timestamp": "2026-12-05T14:09:09.815698",
+    "ticket_id": "TCK-202",
+    "status": "ESCALATED_APPROVED",
+    "summary": "Category=Account, Urgency=High, ApprovalRequired=True, Status=ESCALATED_APPROVED"
+  },
+  {
+    "timestamp": "2026-12-05T14:09:13.594005",
+    "ticket_id": "TCK-203",
+    "status": "ESCALATED_APPROVED",
+    "summary": "Category=Technical, Urgency=Medium, ApprovalRequired=True, Status=ESCALATED_APPROVED"
+  },
+  {
+    "timestamp": "2026-12-05T14:09:13.821337",
+    "ticket_id": "TCK-204",
+    "status": "ESCALATED_APPROVED",
+    "summary": "Category=Account, Urgency=High, ApprovalRequired=True, Status=ESCALATED_APPROVED"
+  },
+  {
+    "timestamp": "2026-12-05T14:09:17.582572",
+    "ticket_id": "TCK-205",
+    "status": "ESCALATED_APPROVED",
+    "summary": "Category=Technical, Urgency=Medium, ApprovalRequired=True, Status=ESCALATED_APPROVED"
+  },
+  {
+    "timestamp": "2026-12-05T14:09:21.473558",
+    "ticket_id": "TCK-206",
+    "status": "ESCALATED_APPROVED",
+    "summary": "Category=Technical, Urgency=Medium, ApprovalRequired=True, Status=ESCALATED_APPROVED"
+  },
+  {
+    "timestamp": "2026-12-05T14:09:25.217123",
+    "ticket_id": "TCK-207",
+    "status": "ESCALATED_APPROVED",
+    "summary": "Category=Technical, Urgency=Medium, ApprovalRequired=True, Status=ESCALATED_APPROVED"
+  },
+  {
+    "timestamp": "2026-12-05T14:09:25.442329",
+    "ticket_id": "TCK-208",
+    "status": "ESCALATED_APPROVED",
+    "summary": "Category=Account, Urgency=High, ApprovalRequired=True, Status=ESCALATED_APPROVED"
+  },
+  {
+    "timestamp": "2026-12-05T14:09:25.654014",
+    "ticket_id": "TCK-209",
+    "status": "ESCALATED_APPROVED",
+    "summary": "Category=Account, Urgency=High, ApprovalRequired=True, Status=ESCALATED_APPROVED"
+  },
+  {
+    "timestamp": "2026-12-05T14:09:29.715273",
+    "ticket_id": "TCK-210",
+    "status": "ESCALATED_APPROVED",
+    "summary": "Category=Technical, Urgency=Medium, ApprovalRequired=True, Status=ESCALATED_APPROVED"
   }
 ]
