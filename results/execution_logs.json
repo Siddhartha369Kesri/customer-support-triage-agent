@@ -1,0 +1,12 @@
+[
+  {
+    "ticket_id": "SMOKE-01",
+    "status": "AUTO_DRAFT_READY",
+    "summary": "Billing email update request handled via support policy lookup."
+  },
+  {
+    "ticket_id": "SMOKE-02",
+    "status": "ESCALATED_APPROVED",
+    "summary": "Refund request above INR 2,000 routed for human approval and approved."
+  }
+]
