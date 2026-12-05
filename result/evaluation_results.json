@@ -1,0 +1,50 @@
+[
+  {
+    "scenario_id": "TS-01",
+    "ticket_id": "TCK-201",
+    "category": "Technical",
+    "expected_approval": false,
+    "actual_approval": true,
+    "final_status": "ESCALATED_APPROVED"
+  },
+  {
+    "scenario_id": "TS-03",
+    "ticket_id": "TCK-203",
+    "category": "Technical",
+    "expected_approval": false,
+    "actual_approval": true,
+    "final_status": "ESCALATED_APPROVED"
+  },
+  {
+    "scenario_id": "TS-05",
+    "ticket_id": "TCK-205",
+    "category": "Technical",
+    "expected_approval": false,
+    "actual_approval": true,
+    "final_status": "ESCALATED_APPROVED"
+  },
+  {
+    "scenario_id": "TS-06",
+    "ticket_id": "TCK-206",
+    "category": "Technical",
+    "expected_approval": false,
+    "actual_approval": true,
+    "final_status": "ESCALATED_APPROVED"
+  },
+  {
+    "scenario_id": "TS-07",
+    "ticket_id": "TCK-207",
+    "category": "Technical",
+    "expected_approval": false,
+    "actual_approval": true,
+    "final_status": "ESCALATED_APPROVED"
+  },
+  {
+    "scenario_id": "TS-10",
+    "ticket_id": "TCK-210",
+    "category": "Technical",
+    "expected_approval": false,
+    "actual_approval": true,
+    "final_status": "ESCALATED_APPROVED"
+  }
+]
