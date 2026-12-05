@@ -3,48 +3,100 @@
     "scenario_id": "TS-01",
     "ticket_id": "TCK-201",
     "category": "Technical",
+    "urgency": "Medium",
     "expected_approval": false,
     "actual_approval": true,
-    "final_status": "ESCALATED_APPROVED"
+    "final_status": "ESCALATED_APPROVED",
+    "log_steps": 5
+  },
+  {
+    "scenario_id": "TS-02",
+    "ticket_id": "TCK-202",
+    "category": "Account",
+    "urgency": "High",
+    "expected_approval": true,
+    "actual_approval": true,
+    "final_status": "ESCALATED_APPROVED",
+    "log_steps": 5
   },
   {
     "scenario_id": "TS-03",
     "ticket_id": "TCK-203",
     "category": "Technical",
+    "urgency": "Medium",
     "expected_approval": false,
     "actual_approval": true,
-    "final_status": "ESCALATED_APPROVED"
+    "final_status": "ESCALATED_APPROVED",
+    "log_steps": 5
+  },
+  {
+    "scenario_id": "TS-04",
+    "ticket_id": "TCK-204",
+    "category": "Account",
+    "urgency": "High",
+    "expected_approval": true,
+    "actual_approval": true,
+    "final_status": "ESCALATED_APPROVED",
+    "log_steps": 5
   },
   {
     "scenario_id": "TS-05",
     "ticket_id": "TCK-205",
     "category": "Technical",
+    "urgency": "Medium",
     "expected_approval": false,
     "actual_approval": true,
-    "final_status": "ESCALATED_APPROVED"
+    "final_status": "ESCALATED_APPROVED",
+    "log_steps": 5
   },
   {
     "scenario_id": "TS-06",
     "ticket_id": "TCK-206",
     "category": "Technical",
+    "urgency": "Medium",
     "expected_approval": false,
     "actual_approval": true,
-    "final_status": "ESCALATED_APPROVED"
+    "final_status": "ESCALATED_APPROVED",
+    "log_steps": 5
   },
   {
     "scenario_id": "TS-07",
     "ticket_id": "TCK-207",
     "category": "Technical",
+    "urgency": "Medium",
     "expected_approval": false,
     "actual_approval": true,
-    "final_status": "ESCALATED_APPROVED"
+    "final_status": "ESCALATED_APPROVED",
+    "log_steps": 5
+  },
+  {
+    "scenario_id": "TS-08",
+    "ticket_id": "TCK-208",
+    "category": "Account",
+    "urgency": "High",
+    "expected_approval": true,
+    "actual_approval": true,
+    "final_status": "ESCALATED_APPROVED",
+    "log_steps": 5
+  },
+  {
+    "scenario_id": "TS-09",
+    "ticket_id": "TCK-209",
+    "category": "Account",
+    "urgency": "High",
+    "expected_approval": true,
+    "actual_approval": true,
+    "final_status": "ESCALATED_APPROVED",
+    "log_steps": 5
   },
   {
     "scenario_id": "TS-10",
     "ticket_id": "TCK-210",
     "category": "Technical",
+    "urgency": "Medium",
     "expected_approval": false,
     "actual_approval": true,
-    "final_status": "ESCALATED_APPROVED"
+    "final_status": "ESCALATED_APPROVED",
+    "log_steps": 5
   }
 ]
